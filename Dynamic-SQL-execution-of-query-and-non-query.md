@@ -1,4 +1,5 @@
 Query 1
+
 `public DataTable GetDataSP(string Server, string Catalog, string ProcedureName, List<SqlParameter> ListSqlParams = null)
     {
         DataTable myDT = new DataTable();
@@ -42,6 +43,7 @@ Query 1
     }`
 
 Query 2
+
 `public DataTable GetData(string Server, string Catalog, string SQLQuery, List<SqlParameter> ListSqlParams = null)
     {
         DataTable myDT = new DataTable();
