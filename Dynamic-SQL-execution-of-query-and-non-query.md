@@ -1,6 +1,7 @@
 Query 1
 
- `public DataTable GetDataSP(string Server, string Catalog, string ProcedureName, List<SqlParameter> ListSqlParams = null)
+ ` 
+public DataTable GetDataSP(string Server, string Catalog, string ProcedureName, List<SqlParameter> ListSqlParams = null)
     {
         DataTable myDT = new DataTable();
 
